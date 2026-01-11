@@ -1,0 +1,6 @@
+city,region,temp_f,temp_c,condition,humidity,wind_mph,forecast_day_1_high,forecast_day_1_low,forecast_day_1_condition,forecast_day_2_high,forecast_day_2_low,forecast_day_2_condition,forecast_day_3_high,forecast_day_3_low,forecast_day_3_condition,sunrise,sunset,moonrise,moonset
+Rome,Lazio,34.0,1.1,Clear,93,5.6,51.5,37.2,Sunny,50.0,37.4,Partly Cloudy ,56.1,44.8,Cloudy ,07:37 AM,04:58 PM,No moonrise,11:14 AM
+Split,Splitsko-Dalmatinska,39.9,4.4,Clear,60,7.6,39.3,28.7,Sunny,42.6,28.6,Sunny,44.4,34.0,Overcast ,07:27 AM,04:37 PM,No moonrise,10:56 AM
+Athens,Attica,44.8,7.1,Partly cloudy,81,11.4,55.0,43.7,Patchy rain nearby,41.1,35.7,Patchy rain nearby,48.0,34.4,Sunny,07:41 AM,05:25 PM,12:07 AM,11:33 AM
+Nice,Provence-Alpes-Cote d'Azur,44.6,7.0,Clear,31,9.6,50.5,38.6,Sunny,48.4,41.0,Sunny,52.8,42.7,Cloudy ,08:04 AM,05:14 PM,12:21 AM,11:33 AM
+New York,New York,41.4,5.2,Mist,89,6.0,53.8,39.9,Moderate rain,48.7,32.5,Partly Cloudy ,40.3,28.4,Partly Cloudy ,07:20 AM,04:48 PM,No moonrise,11:07 AM
